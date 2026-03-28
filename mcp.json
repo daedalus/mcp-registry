@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-registry": {
+      "command": "mcp-registry",
+      "env": {}
+    }
+  }
+}
